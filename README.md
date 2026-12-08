@@ -1,4 +1,8 @@
-# PocketVPS  
+# PocketVPS
+
+[![License](https://img.shields.io/badge/License-Custom-lightgrey)](LICENSE.md)
+[![Platform](https://img.shields.io/badge/Platform-Termux%20(Android)-000000?logo=gnu-bash&logoColor=white)](instructions.md)
+[![Tunnel](https://img.shields.io/badge/Tunnel-Serveo%20SSH-blue)](instructions.md)
 
 A simple yet powerful project by **`Itz0Cat`**, bringing VPS to your pocket!  
 
